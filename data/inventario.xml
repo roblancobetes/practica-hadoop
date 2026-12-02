@@ -1,0 +1,2003 @@
+<?xml version='1.0' encoding='utf-8'?>
+<inventario>
+  <producto id="1">
+    <stock>98</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="2">
+    <stock>517</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="3">
+    <stock>166</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="4">
+    <stock>995</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="5">
+    <stock>481</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="6">
+    <stock>188</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="7">
+    <stock>69</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="8">
+    <stock>178</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="9">
+    <stock>174</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="10">
+    <stock>871</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="11">
+    <stock>985</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="12">
+    <stock>702</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="13">
+    <stock>325</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="14">
+    <stock>146</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="15">
+    <stock>102</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="16">
+    <stock>886</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="17">
+    <stock>788</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="18">
+    <stock>174</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="19">
+    <stock>264</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="20">
+    <stock>410</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="21">
+    <stock>671</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="22">
+    <stock>78</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="23">
+    <stock>716</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="24">
+    <stock>538</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="25">
+    <stock>661</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="26">
+    <stock>450</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="27">
+    <stock>592</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="28">
+    <stock>408</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="29">
+    <stock>490</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="30">
+    <stock>830</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="31">
+    <stock>601</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="32">
+    <stock>219</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="33">
+    <stock>417</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="34">
+    <stock>647</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="35">
+    <stock>492</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="36">
+    <stock>413</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="37">
+    <stock>93</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="38">
+    <stock>644</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="39">
+    <stock>598</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="40">
+    <stock>406</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="41">
+    <stock>863</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="42">
+    <stock>369</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="43">
+    <stock>367</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="44">
+    <stock>197</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="45">
+    <stock>137</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="46">
+    <stock>453</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="47">
+    <stock>905</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="48">
+    <stock>331</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="49">
+    <stock>225</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="50">
+    <stock>38</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="51">
+    <stock>50</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="52">
+    <stock>92</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="53">
+    <stock>538</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="54">
+    <stock>220</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="55">
+    <stock>257</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="56">
+    <stock>927</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="57">
+    <stock>501</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="58">
+    <stock>296</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="59">
+    <stock>600</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="60">
+    <stock>464</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="61">
+    <stock>493</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="62">
+    <stock>60</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="63">
+    <stock>121</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="64">
+    <stock>137</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="65">
+    <stock>919</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="66">
+    <stock>648</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="67">
+    <stock>1000</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="68">
+    <stock>422</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="69">
+    <stock>684</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="70">
+    <stock>297</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="71">
+    <stock>797</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="72">
+    <stock>289</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="73">
+    <stock>822</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="74">
+    <stock>205</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="75">
+    <stock>67</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="76">
+    <stock>131</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="77">
+    <stock>256</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="78">
+    <stock>248</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="79">
+    <stock>592</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="80">
+    <stock>917</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="81">
+    <stock>452</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="82">
+    <stock>375</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="83">
+    <stock>963</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="84">
+    <stock>700</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="85">
+    <stock>588</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="86">
+    <stock>279</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="87">
+    <stock>439</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="88">
+    <stock>422</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="89">
+    <stock>295</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="90">
+    <stock>982</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="91">
+    <stock>344</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="92">
+    <stock>880</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="93">
+    <stock>746</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="94">
+    <stock>569</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="95">
+    <stock>562</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="96">
+    <stock>39</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="97">
+    <stock>929</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="98">
+    <stock>218</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="99">
+    <stock>468</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="100">
+    <stock>650</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="101">
+    <stock>867</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="102">
+    <stock>235</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="103">
+    <stock>170</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="104">
+    <stock>193</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="105">
+    <stock>975</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="106">
+    <stock>934</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="107">
+    <stock>868</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="108">
+    <stock>761</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="109">
+    <stock>799</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="110">
+    <stock>539</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="111">
+    <stock>755</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="112">
+    <stock>39</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="113">
+    <stock>242</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="114">
+    <stock>230</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="115">
+    <stock>262</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="116">
+    <stock>772</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="117">
+    <stock>780</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="118">
+    <stock>642</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="119">
+    <stock>76</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="120">
+    <stock>620</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="121">
+    <stock>539</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="122">
+    <stock>716</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="123">
+    <stock>370</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="124">
+    <stock>551</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="125">
+    <stock>588</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="126">
+    <stock>704</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="127">
+    <stock>812</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="128">
+    <stock>876</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="129">
+    <stock>237</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="130">
+    <stock>821</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="131">
+    <stock>100</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="132">
+    <stock>69</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="133">
+    <stock>682</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="134">
+    <stock>225</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="135">
+    <stock>423</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="136">
+    <stock>62</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="137">
+    <stock>414</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="138">
+    <stock>576</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="139">
+    <stock>89</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="140">
+    <stock>396</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="141">
+    <stock>61</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="142">
+    <stock>309</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="143">
+    <stock>798</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="144">
+    <stock>416</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="145">
+    <stock>615</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="146">
+    <stock>384</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="147">
+    <stock>814</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="148">
+    <stock>122</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="149">
+    <stock>886</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="150">
+    <stock>661</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="151">
+    <stock>203</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="152">
+    <stock>898</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="153">
+    <stock>928</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="154">
+    <stock>411</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="155">
+    <stock>850</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="156">
+    <stock>537</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="157">
+    <stock>101</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="158">
+    <stock>249</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="159">
+    <stock>728</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="160">
+    <stock>447</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="161">
+    <stock>981</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="162">
+    <stock>710</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="163">
+    <stock>380</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="164">
+    <stock>59</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="165">
+    <stock>942</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="166">
+    <stock>135</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="167">
+    <stock>426</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="168">
+    <stock>629</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="169">
+    <stock>86</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="170">
+    <stock>173</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="171">
+    <stock>203</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="172">
+    <stock>290</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="173">
+    <stock>550</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="174">
+    <stock>910</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="175">
+    <stock>380</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="176">
+    <stock>316</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="177">
+    <stock>152</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="178">
+    <stock>503</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="179">
+    <stock>127</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="180">
+    <stock>342</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="181">
+    <stock>521</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="182">
+    <stock>515</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="183">
+    <stock>403</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="184">
+    <stock>336</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="185">
+    <stock>93</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="186">
+    <stock>220</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="187">
+    <stock>712</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="188">
+    <stock>403</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="189">
+    <stock>15</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="190">
+    <stock>883</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="191">
+    <stock>386</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="192">
+    <stock>844</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="193">
+    <stock>747</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="194">
+    <stock>708</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="195">
+    <stock>642</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="196">
+    <stock>888</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="197">
+    <stock>334</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="198">
+    <stock>597</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="199">
+    <stock>713</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="200">
+    <stock>562</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="201">
+    <stock>720</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="202">
+    <stock>651</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="203">
+    <stock>170</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="204">
+    <stock>643</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="205">
+    <stock>193</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="206">
+    <stock>512</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="207">
+    <stock>181</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="208">
+    <stock>517</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="209">
+    <stock>624</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="210">
+    <stock>539</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="211">
+    <stock>616</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="212">
+    <stock>609</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="213">
+    <stock>136</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="214">
+    <stock>153</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="215">
+    <stock>113</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="216">
+    <stock>753</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="217">
+    <stock>512</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="218">
+    <stock>160</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="219">
+    <stock>706</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="220">
+    <stock>262</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="221">
+    <stock>256</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="222">
+    <stock>82</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="223">
+    <stock>948</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="224">
+    <stock>243</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="225">
+    <stock>700</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="226">
+    <stock>235</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="227">
+    <stock>933</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="228">
+    <stock>875</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="229">
+    <stock>629</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="230">
+    <stock>368</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="231">
+    <stock>726</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="232">
+    <stock>819</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="233">
+    <stock>803</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="234">
+    <stock>156</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="235">
+    <stock>189</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="236">
+    <stock>924</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="237">
+    <stock>266</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="238">
+    <stock>230</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="239">
+    <stock>113</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="240">
+    <stock>153</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="241">
+    <stock>517</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="242">
+    <stock>763</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="243">
+    <stock>263</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="244">
+    <stock>774</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="245">
+    <stock>346</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="246">
+    <stock>409</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="247">
+    <stock>654</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="248">
+    <stock>675</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="249">
+    <stock>986</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="250">
+    <stock>453</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="251">
+    <stock>824</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="252">
+    <stock>102</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="253">
+    <stock>938</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="254">
+    <stock>91</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="255">
+    <stock>593</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="256">
+    <stock>457</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="257">
+    <stock>485</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="258">
+    <stock>489</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="259">
+    <stock>186</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="260">
+    <stock>789</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="261">
+    <stock>891</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="262">
+    <stock>299</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="263">
+    <stock>959</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="264">
+    <stock>707</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="265">
+    <stock>750</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="266">
+    <stock>635</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="267">
+    <stock>732</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="268">
+    <stock>870</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="269">
+    <stock>582</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="270">
+    <stock>109</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="271">
+    <stock>255</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="272">
+    <stock>554</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="273">
+    <stock>720</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="274">
+    <stock>487</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="275">
+    <stock>572</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="276">
+    <stock>319</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="277">
+    <stock>423</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="278">
+    <stock>971</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="279">
+    <stock>406</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="280">
+    <stock>172</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="281">
+    <stock>414</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="282">
+    <stock>230</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="283">
+    <stock>464</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="284">
+    <stock>456</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="285">
+    <stock>997</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="286">
+    <stock>870</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="287">
+    <stock>289</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="288">
+    <stock>448</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="289">
+    <stock>886</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="290">
+    <stock>338</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="291">
+    <stock>544</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="292">
+    <stock>749</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="293">
+    <stock>686</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="294">
+    <stock>715</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="295">
+    <stock>431</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="296">
+    <stock>524</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="297">
+    <stock>389</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="298">
+    <stock>280</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="299">
+    <stock>828</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="300">
+    <stock>414</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="301">
+    <stock>537</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="302">
+    <stock>283</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="303">
+    <stock>367</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="304">
+    <stock>917</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="305">
+    <stock>451</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="306">
+    <stock>468</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="307">
+    <stock>119</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="308">
+    <stock>463</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="309">
+    <stock>906</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="310">
+    <stock>208</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="311">
+    <stock>761</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="312">
+    <stock>235</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="313">
+    <stock>247</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="314">
+    <stock>874</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="315">
+    <stock>321</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="316">
+    <stock>49</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="317">
+    <stock>790</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="318">
+    <stock>840</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="319">
+    <stock>391</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="320">
+    <stock>767</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="321">
+    <stock>90</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="322">
+    <stock>877</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="323">
+    <stock>754</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="324">
+    <stock>292</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="325">
+    <stock>723</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="326">
+    <stock>473</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="327">
+    <stock>354</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="328">
+    <stock>255</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="329">
+    <stock>600</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="330">
+    <stock>653</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="331">
+    <stock>115</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="332">
+    <stock>513</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="333">
+    <stock>753</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="334">
+    <stock>646</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="335">
+    <stock>340</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="336">
+    <stock>464</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="337">
+    <stock>775</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="338">
+    <stock>706</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="339">
+    <stock>351</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="340">
+    <stock>72</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="341">
+    <stock>837</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="342">
+    <stock>458</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="343">
+    <stock>34</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="344">
+    <stock>286</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="345">
+    <stock>426</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="346">
+    <stock>834</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="347">
+    <stock>906</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="348">
+    <stock>418</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="349">
+    <stock>631</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="350">
+    <stock>649</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="351">
+    <stock>836</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="352">
+    <stock>552</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="353">
+    <stock>363</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="354">
+    <stock>52</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="355">
+    <stock>637</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="356">
+    <stock>96</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="357">
+    <stock>525</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="358">
+    <stock>372</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="359">
+    <stock>660</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="360">
+    <stock>883</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="361">
+    <stock>582</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="362">
+    <stock>582</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="363">
+    <stock>846</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="364">
+    <stock>125</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="365">
+    <stock>421</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="366">
+    <stock>175</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="367">
+    <stock>467</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="368">
+    <stock>572</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="369">
+    <stock>431</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="370">
+    <stock>664</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="371">
+    <stock>481</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="372">
+    <stock>102</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="373">
+    <stock>923</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="374">
+    <stock>702</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="375">
+    <stock>26</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="376">
+    <stock>513</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="377">
+    <stock>840</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="378">
+    <stock>870</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="379">
+    <stock>779</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="380">
+    <stock>683</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="381">
+    <stock>749</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="382">
+    <stock>528</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="383">
+    <stock>95</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="384">
+    <stock>631</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="385">
+    <stock>692</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="386">
+    <stock>76</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="387">
+    <stock>502</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="388">
+    <stock>722</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="389">
+    <stock>463</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="390">
+    <stock>854</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="391">
+    <stock>362</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="392">
+    <stock>300</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="393">
+    <stock>273</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="394">
+    <stock>97</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="395">
+    <stock>89</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="396">
+    <stock>899</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="397">
+    <stock>607</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="398">
+    <stock>705</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="399">
+    <stock>333</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="400">
+    <stock>764</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="401">
+    <stock>302</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="402">
+    <stock>919</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="403">
+    <stock>230</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="404">
+    <stock>439</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="405">
+    <stock>339</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="406">
+    <stock>450</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="407">
+    <stock>407</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="408">
+    <stock>753</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="409">
+    <stock>994</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="410">
+    <stock>133</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="411">
+    <stock>558</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="412">
+    <stock>757</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="413">
+    <stock>947</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="414">
+    <stock>29</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="415">
+    <stock>275</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="416">
+    <stock>951</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="417">
+    <stock>620</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="418">
+    <stock>371</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="419">
+    <stock>160</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="420">
+    <stock>873</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="421">
+    <stock>708</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="422">
+    <stock>505</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="423">
+    <stock>294</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="424">
+    <stock>434</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="425">
+    <stock>806</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="426">
+    <stock>557</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="427">
+    <stock>693</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="428">
+    <stock>346</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="429">
+    <stock>574</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="430">
+    <stock>389</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="431">
+    <stock>354</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="432">
+    <stock>867</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="433">
+    <stock>207</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="434">
+    <stock>531</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="435">
+    <stock>60</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="436">
+    <stock>830</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="437">
+    <stock>188</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="438">
+    <stock>467</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="439">
+    <stock>385</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="440">
+    <stock>172</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="441">
+    <stock>487</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="442">
+    <stock>397</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="443">
+    <stock>370</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="444">
+    <stock>575</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="445">
+    <stock>882</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="446">
+    <stock>318</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="447">
+    <stock>879</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="448">
+    <stock>517</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="449">
+    <stock>570</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="450">
+    <stock>199</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="451">
+    <stock>878</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="452">
+    <stock>37</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="453">
+    <stock>648</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="454">
+    <stock>371</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="455">
+    <stock>72</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="456">
+    <stock>817</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="457">
+    <stock>505</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="458">
+    <stock>475</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="459">
+    <stock>17</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="460">
+    <stock>39</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="461">
+    <stock>232</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="462">
+    <stock>97</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="463">
+    <stock>260</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="464">
+    <stock>919</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="465">
+    <stock>697</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="466">
+    <stock>219</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="467">
+    <stock>734</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="468">
+    <stock>981</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="469">
+    <stock>939</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="470">
+    <stock>348</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+  <producto id="471">
+    <stock>856</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="472">
+    <stock>837</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="473">
+    <stock>245</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="474">
+    <stock>74</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="475">
+    <stock>894</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="476">
+    <stock>898</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="477">
+    <stock>470</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="478">
+    <stock>384</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="479">
+    <stock>329</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="480">
+    <stock>26</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="481">
+    <stock>235</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="482">
+    <stock>549</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="483">
+    <stock>248</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="484">
+    <stock>904</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="485">
+    <stock>576</stock>
+    <almacen>Madrid</almacen>
+  </producto>
+  <producto id="486">
+    <stock>609</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="487">
+    <stock>834</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="488">
+    <stock>134</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="489">
+    <stock>267</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="490">
+    <stock>213</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="491">
+    <stock>748</stock>
+    <almacen>Vitoria</almacen>
+  </producto>
+  <producto id="492">
+    <stock>301</stock>
+    <almacen>Bilbao</almacen>
+  </producto>
+  <producto id="493">
+    <stock>809</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="494">
+    <stock>563</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="495">
+    <stock>66</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="496">
+    <stock>386</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="497">
+    <stock>959</stock>
+    <almacen>Valencia</almacen>
+  </producto>
+  <producto id="498">
+    <stock>646</stock>
+    <almacen>Barcelona</almacen>
+  </producto>
+  <producto id="499">
+    <stock>163</stock>
+    <almacen>Sevilla</almacen>
+  </producto>
+  <producto id="500">
+    <stock>872</stock>
+    <almacen>Zaragoza</almacen>
+  </producto>
+</inventario>

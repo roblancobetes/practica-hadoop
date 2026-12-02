@@ -65,5 +65,3 @@ Desde Bash (Linux o WSL): `bash scripts/start.sh`, `bash scripts/status.sh`, `ba
 ## Diagnóstico
 - `docker compose logs --tail=100 namenode` y `docker compose logs --tail=100 datanode1`.
 - `docker compose logs --tail=100 nodemanager` para YARN.
-
-
