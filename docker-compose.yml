@@ -5,6 +5,7 @@ x-common: &common
   environment:
     HADOOP_CONF_DIR: /opt/hadoop/etc/hadoop
     HADOOP_HOME: /opt/hadoop
+    HADOOP_MAPRED_HOME: /opt/hadoop
   restart: unless-stopped
   networks: [hadoop]
   volumes:
@@ -14,6 +15,7 @@ x-common: &common
     - ./config/mapred-site.xml:/opt/hadoop/etc/hadoop/mapred-site.xml:ro
 
 services:
+
   namenode:
     <<: *common
     hostname: namenode
@@ -34,11 +36,13 @@ services:
       - ./config/mapred-site.xml:/opt/hadoop/etc/hadoop/mapred-site.xml:ro
       - namenode_data:/hadoop/name
       - ./data:/data:ro
+      - ./jobs:/jobs
     healthcheck:
       test: ["CMD-SHELL", "/opt/hadoop/bin/hdfs dfsadmin -safemode get >/dev/null 2>&1"]
       interval: 10s
       timeout: 10s
       retries: 20
+
   datanode1:
     <<: *common
     hostname: datanode1
@@ -52,6 +56,7 @@ services:
       - ./config/yarn-site.xml:/opt/hadoop/etc/hadoop/yarn-site.xml:ro
       - ./config/mapred-site.xml:/opt/hadoop/etc/hadoop/mapred-site.xml:ro
       - datanode1_data:/hadoop/data
+
   datanode2:
     <<: *common
     hostname: datanode2
@@ -65,14 +70,21 @@ services:
       - ./config/yarn-site.xml:/opt/hadoop/etc/hadoop/yarn-site.xml:ro
       - ./config/mapred-site.xml:/opt/hadoop/etc/hadoop/mapred-site.xml:ro
       - datanode2_data:/hadoop/data
+
   resourcemanager:
     <<: *common
     hostname: resourcemanager
     command: ["exec /opt/hadoop/bin/yarn resourcemanager"]
     ports:
       - "127.0.0.1:8088:8088"
+
   nodemanager:
     <<: *common
+    image: hadoop-python:3.4.1
+    pull_policy: build
+    build:
+      context: .
+      dockerfile: Dockerfile
     hostname: nodemanager
     command: ["exec /opt/hadoop/bin/yarn nodemanager"]
     depends_on: [resourcemanager]
@@ -80,6 +92,7 @@ services:
 networks:
   hadoop:
     driver: bridge
+
 volumes:
   namenode_data:
   datanode1_data:
