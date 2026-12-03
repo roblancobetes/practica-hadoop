@@ -36,7 +36,7 @@ services:
       - ./config/mapred-site.xml:/opt/hadoop/etc/hadoop/mapred-site.xml:ro
       - namenode_data:/hadoop/name
       - ./data:/data:ro
-      - ./jobs:/jobs
+      - ./jobs:/jobs:ro
     healthcheck:
       test: ["CMD-SHELL", "/opt/hadoop/bin/hdfs dfsadmin -safemode get >/dev/null 2>&1"]
       interval: 10s
